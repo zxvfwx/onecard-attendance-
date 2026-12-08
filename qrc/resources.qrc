@@ -1,0 +1,6 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <!-- 图标全部由 src/ui/icons.cpp 用 QPainter 绘制，这里仅保留资源入口备用 -->
+    <qresource prefix="/">
+    </qresource>
+</RCC>

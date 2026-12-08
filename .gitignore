@@ -1,0 +1,51 @@
+# ---- 构建产物 ----
+build/
+dist/
+*.o
+*.obj
+Makefile
+Makefile.Debug
+Makefile.Release
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.pro.user
+*.pro.user.*
+
+# ---- 可执行与调试文件（源码仓库不需要，请自行构建）----
+*.exe
+*.pdb
+*.ilk
+*.exp
+
+# ---- 人脸模型文件过大（约 300 MB），不进仓库，见 README 获取方式 ----
+SeetaFace6/models/*.csta
+
+# ---- 运行时生成的临时文件 ----
+_preview_*.docx
+gen_intro_tmp.py
+enrolled_face.png
+*.log
+_deploy_out.txt
+_deploy_err.txt
+
+# ---- 系统与编辑器 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# ---- 本地数据库 ----
+*.db
+*.db-journal
+*.sqlite
+
+# ============================================================================
+#  说明：SeetaFace6/lib 下的 *.a 导入库和 *.dll 运行时库**故意保留**
+#        - *.a 是 MinGW 链接所必需，缺了编不过
+#        - *.dll 是运行所必需，共约 12 MB
+#        模型文件（models/*.csta）因为近 300 MB 才排除在外。
+# ============================================================================
