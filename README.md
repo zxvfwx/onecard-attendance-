@@ -278,6 +278,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File tools\deploy.ps1
 程序里内置了照片模式：把一张人脸照片当作识别输入，走完整的
 「检测 → 提特征 → 比对 → 写考勤」链路。
 
+> **仓库不含任何真实人脸图片。** 请自行准备一张正面单人照，命名为
+> `sample/demo_face.jpg`（详见 `sample/README.md`）。`.gitignore` 已排除该目录下的
+> 图片，你的照片不会被误提交。
+
 ```powershell
 # 1. 用照片给员工录入人脸（不需要摄像头）
 AttendanceCardSystem.exe --enroll-photo=A0011=D:\...\sample\demo_face.jpg

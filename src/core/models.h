@@ -255,7 +255,8 @@ struct AppConfig
     // ---- 相机 ----
     //! 视频来源：auto=有摄像头就用摄像头，否则退照片模式；camera=只用摄像头；photo=只用照片
     QString cameraSource   = QStringLiteral("auto");
-    //! 照片模式下使用的人脸图片（空则自动找 exe 旁的 sample/demo_face.jpg）
+    //! 照片模式下使用的人脸图片（空则自动找 exe 旁的 sample/demo_face.jpg；
+    //! 该照片为用户自行提供，仓库不含任何真实人脸图片，见 sample/README.md）
     QString photoPath;
 
     // ---- 设备 ----

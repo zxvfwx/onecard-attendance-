@@ -815,11 +815,13 @@ void PageKiosk::enablePhotoMode(const QString &path)
 
     if (p.isEmpty()) {
         if (m_cameraStatus) {
-            m_cameraStatus->setText(QStringLiteral("照片模式：未找到 sample/demo_face.jpg"));
+            m_cameraStatus->setText(
+                QStringLiteral("照片模式：未找到 sample/demo_face.jpg（见 sample/README.md）"));
             m_cameraStatus->setStyleSheet(Theme::textStyle(pal.danger, 12));
         }
         if (m_faceView)
-            m_faceView->setPlaceholder(QStringLiteral("没有可用摄像头\n也找不到照片文件 sample/demo_face.jpg"));
+            m_faceView->setPlaceholder(
+                QStringLiteral("没有可用摄像头\n也找不到照片文件\n请把照片放到 sample/demo_face.jpg"));
         return;
     }
 

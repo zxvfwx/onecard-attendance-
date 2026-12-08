@@ -22,6 +22,17 @@ ui_*.h
 # ---- 人脸模型文件过大（约 300 MB），不进仓库，见 README 获取方式 ----
 SeetaFace6/models/*.csta
 
+# ---- 个人人脸照片 / 生物特征，绝不入库 ----
+sample/*.jpg
+sample/*.jpeg
+sample/*.png
+sample/*.bmp
+enrolled_face*.png
+enrolled_face*.jpg
+face_*.jpg
+face_*.png
+*.csta
+
 # ---- 运行时生成的临时文件 ----
 _preview_*.docx
 gen_intro_tmp.py
