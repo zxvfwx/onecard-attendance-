@@ -42,7 +42,7 @@ $env:PATH = "$QtBin;$MingwBin;" + $env:PATH
 # ---- 1. 导入库自检 ---------------------------------------------------------
 $libDir = Join-Path $projectRoot 'SeetaFace6\lib'
 $needLibs = @('libSeetaFaceDetector600.a', 'libSeetaFaceLandmarker600.a',
-              'libSeetaFaceRecognizer610.a', 'libSeetaFaceAuthorize.a',
+              'libSeetaFaceRecognizer610.a', 'libSeetaAuthorize.a',
               'libtennis.a', 'libORZ.a')
 $missing = @($needLibs | Where-Object { -not (Test-Path -LiteralPath (Join-Path $libDir $_)) })
 if ($missing.Count -gt 0) {
